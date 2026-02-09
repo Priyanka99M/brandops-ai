@@ -1,0 +1,7 @@
+{
+  "name": "BrandOps AI",
+  "description": "A multi-step, flow-based AI platform for brand DNA extraction, campaign planning, and high-quality creative generation with AI-driven quality assurance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
